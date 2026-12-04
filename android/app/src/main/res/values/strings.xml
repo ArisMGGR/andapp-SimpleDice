@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Dice</string>
+    <string name="add_die">Add a die</string>
+    <string name="remove_die">Remove a die</string>
+    <string name="plus">+</string>
+    <string name="minus">−</string>
+    <string name="roll">ROLL</string>
+    <string name="mute">Mute sound</string>
+    <string name="unmute">Turn sound on</string>
+    <string name="tap_hint">Tap the dice or press ROLL</string>
+    <string name="dice_count">%1$d / %2$d dice</string>
+    <string name="total">Total: %1$d</string>
+    <string name="die_description">Die showing %1$d</string>
+</resources>

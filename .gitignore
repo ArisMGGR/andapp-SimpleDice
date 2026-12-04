@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Secrets and signing material. Never commit.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.properties
+
+# ---------------------------------------------------------------------------
+# Android / Gradle
+# ---------------------------------------------------------------------------
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+android/app/release/
+android/app/debug/
+captures/
+*.hprof
+*.log
+
+# ---------------------------------------------------------------------------
+# Local audit reports (code-check plugin) and Claude local settings
+# ---------------------------------------------------------------------------
+tests/FINDINGS.md
+tests/LOG.md
+tests/VERIFY.md
+tests/PASSES.md
+.claude/settings.local.json
+CLAUDE.local.md
+
+# ---------------------------------------------------------------------------
+# Editors and IDEs
+# ---------------------------------------------------------------------------
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# OS junk
+# ---------------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
