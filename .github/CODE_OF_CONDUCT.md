@@ -29,7 +29,7 @@ Examples of unacceptable behaviour:
 
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
 reported to the maintainer by opening a
-[private security advisory](https://github.com/ArisMGGR/app-SimpleDice/security/advisories/new),
+[private security advisory](https://github.com/ArisMGGR/andapp-SimpleDice/security/advisories/new),
 which is visible only to the maintainer, or by contacting
 [@ArisMGGR](https://github.com/ArisMGGR) directly on GitHub.
 

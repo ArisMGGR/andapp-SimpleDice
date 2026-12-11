@@ -32,10 +32,7 @@ captures/
 # ---------------------------------------------------------------------------
 # Local audit reports (code-check plugin) and Claude local settings
 # ---------------------------------------------------------------------------
-tests/FINDINGS.md
-tests/LOG.md
-tests/VERIFY.md
-tests/PASSES.md
+/tests/
 .claude/settings.local.json
 CLAUDE.local.md
 
@@ -47,6 +44,13 @@ CLAUDE.local.md
 .vscode/
 *.swp
 *~
+
+# ---------------------------------------------------------------------------
+# Backups and scratch files
+# ---------------------------------------------------------------------------
+*.bak
+*.tmp
+*.orig
 
 # ---------------------------------------------------------------------------
 # OS junk
