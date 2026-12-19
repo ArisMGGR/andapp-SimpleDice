@@ -14,6 +14,9 @@ A simple Android dice roller, written in Java (Gradle, Android Studio), with a r
 Dice sounds: [Casino Audio](https://kenney.nl/assets/casino-audio) by Kenney (kenney.nl),
 released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
+Volume icons: [Material Icons](https://github.com/google/material-design-icons) by Google,
+released under the [Apache License 2.0](LICENSES/Apache-2.0.txt).
+
 ## How random is it?
 
 Every die is rolled with `java.security.SecureRandom`, which on Android draws from the
